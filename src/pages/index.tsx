@@ -8,17 +8,18 @@ const roboto = Roboto({
 
 export default function Home() {
   return (
+    <>
     <div
-      className={`${roboto.className} w-full bg-[#171717] font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20`}
+      className={`${roboto.className} w-full bg-[#171717]`}
     >
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-
+      <main className="w-full flex flex-col relative justify-center items-center min-h-screen">
         <ErrorCard />
-        
       </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
+    </div>
+
+    {/* <footer className="sticky text-center bottom-0 text-gray-500 p-4">
         <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
+          className="hover:underline hover:underline-offset-4"
           href="https://www.netshoes.com.br/busca?nsCat=Natural&q=t%C3%AAnis%20mizuno"
           target="_blank"
           rel="noopener noreferrer"
@@ -26,7 +27,7 @@ export default function Home() {
           
           Clique para ver a página original
         </a>
-      </footer>
-    </div>
+      </footer>  */}
+    </>
   );
 }
